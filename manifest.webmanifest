@@ -1,0 +1,26 @@
+{
+  "name": "Hair Pop — jogo de salão de beleza",
+  "short_name": "Hair Pop",
+  "description": "Corte, pinte e arrase nos cabelos das clientes!",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#F42478",
+  "theme_color": "#F42478",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
